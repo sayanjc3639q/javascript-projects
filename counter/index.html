@@ -1,27 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Counter Application</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class="main">
+  <main class="main">
+    <header class="card-header">
       <h1>Counter Application</h1>
-      <button class="theme" id="toogle-theme" aria-pressed="false"><i class="fas fa-moon"></i></button>
-      <div class="display"></div>
+      <button class="theme" id="toggle-theme" type="button" aria-pressed="false" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+    </header>
 
-      <section class="counter" id="counter">
-        <p class="counter-display" id="counter-value">0</p>
-        <div class="counter-actions">
-          <button class="btn-counter fas fa-add" id="increment"></button>
-          <button class="btn-counter fas fa-minus" id="increment"></button>
-          <button class="btn-counter fas fa-solid fa-rotate" id="increment"></button>         
-        </div>
-      </section>
-    </div>
-    <script src="script.js"></script>
+    <section class="counter" id="counter" aria-label="Counter">
+      <p class="counter-display" id="counter-value">0</p>
+      <div class="counter-actions">
+        <button class="btn-counter" id="decrement" type="button" aria-label="Decrement">
+          <i class="fas fa-minus"></i>
+        </button>
+        <button class="btn-counter btn-reset" id="reset" type="button" aria-label="Reset">
+          <i class="fas fa-rotate"></i>
+        </button>
+        <button class="btn-counter" id="increment" type="button" aria-label="Increment">
+          <i class="fas fa-plus"></i>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
